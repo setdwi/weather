@@ -46292,3 +46292,4 @@ error code: 504
 {"reason":"Provide latitude and longitude, or a bounding_box.","error":true}
 {"reason":"Provide latitude and longitude, or a bounding_box.","error":true}
 {"reason":"Provide latitude and longitude, or a bounding_box.","error":true}
+{"error":true,"reason":"Provide latitude and longitude, or a bounding_box."}
